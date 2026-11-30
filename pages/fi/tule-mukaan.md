@@ -14,7 +14,7 @@ Takadolta löytyvät
 
 Uutena harrastajana pääset parhaiten mukaan käymällä valitsemasi lajin peruskurssin. Seuraavat alkavat peruskurssit:
 
-* **BJJ aikuiset: kausi käynnissä, kysele vapaita paikkoja. Seuraava peruskurssi 15.9.2026!**
+* **BJJ aikuiset: kausi käynnissä, kysele vapaita paikkoja. Seuraava peruskurssi 12.1.2027!**
 * **BJJ junnut: kausi käynnissä, kysele vapaita paikkoja!**
 * **EJJ non-stop aloitus uusille harrastajille keskiviikkoisin ja sunnuntaisin**
 
